@@ -1,0 +1,1 @@
+Host-managed camera rigs running outside deterministic rollback for silky 60-240+ FPS framing.

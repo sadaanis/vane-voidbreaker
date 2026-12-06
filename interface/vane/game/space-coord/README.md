@@ -1,0 +1,1 @@
+Hierarchical integer-grid floating-origin coordinates (`big_space` + `oxijolt` f64 bubbles).

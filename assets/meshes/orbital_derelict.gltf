@@ -1,0 +1,10 @@
+{
+  "asset": { "version": "2.0", "generator": "Vane: Voidbreaker Alpha Hull Builder" },
+  "scene": 0,
+  "scenes": [{ "name": "OrbitalDerelict", "nodes": [0, 1, 2] }],
+  "nodes": [
+    { "name": "HullSpine", "translation": [0.0, 0.0, 0.0], "scale": [42.0, 18.0, 95.0] },
+    { "name": "BrokenRing", "translation": [0.0, 12.0, -15.0], "scale": [64.0, 64.0, 12.0] },
+    { "name": "DockingPylon", "translation": [28.0, -8.0, 22.0], "scale": [14.0, 24.0, 14.0] }
+  ]
+}

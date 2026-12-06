@@ -1,0 +1,1 @@
+Foveated streaming & rendering budget telemetry (`vane-fovea` + `vane-stream`).

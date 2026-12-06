@@ -1,0 +1,1 @@
+Asynchronous voxel chunk edits & destruction (`block-mesh-bgm` + incremental colliders).

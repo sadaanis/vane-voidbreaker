@@ -1,0 +1,13 @@
+import {
+  "moonbitlang/core/math" @math,
+  "vane/game/interface/vane/game/types" @types,
+  "vane/game/interface/vane/game/world" @world,
+  "vane/game/interface/vane/game/physics" @physics,
+  "vane/game/interface/vane/game/input" @input,
+  "vane/game/interface/vane/game/camera" @camera,
+  "vane/game/interface/vane/game/ui" @ui,
+  "vane/game/interface/vane/game/world-volumetrics" @volumetrics,
+  "vane/game/src/modes" @modes,
+}
+
+warnings = "-44"

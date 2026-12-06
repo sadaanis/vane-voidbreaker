@@ -1,0 +1,12 @@
+{
+  "asset": { "version": "2.0", "generator": "Vane: Voidbreaker Alpha Hull Builder" },
+  "scene": 0,
+  "scenes": [{ "name": "KestrelStriker", "nodes": [0, 1, 2, 3, 4] }],
+  "nodes": [
+    { "name": "CockpitCore", "translation": [0.0, 0.0, 0.0], "scale": [1.2, 0.8, 2.6] },
+    { "name": "LeftWing", "translation": [-3.4, 0.0, 0.3], "scale": [2.2, 0.22, 1.3] },
+    { "name": "RightWing", "translation": [3.4, 0.0, 0.3], "scale": [2.2, 0.22, 1.3] },
+    { "name": "MainThruster", "translation": [0.0, 0.0, 2.8], "scale": [0.9, 0.8, 0.9] },
+    { "name": "DorsalTurret", "translation": [0.0, 0.9, -0.5], "scale": [0.45, 0.45, 0.8] }
+  ]
+}

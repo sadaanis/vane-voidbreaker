@@ -1,0 +1,1 @@
+Core world manipulation, batched command ring, and spatial cell preloading.

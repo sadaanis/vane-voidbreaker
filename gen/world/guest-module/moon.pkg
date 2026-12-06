@@ -1,0 +1,5 @@
+import {
+  "vane/game/src" @vb,
+}
+
+warnings = "-44"

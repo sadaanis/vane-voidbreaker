@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "world_id": "019a9f00-7b11-7000-8e42-564f49444252",
+  "title": "Vane: Voidbreaker Alpha",
+  "version": "0.3.0-alpha.2",
+  "engine_min_semver": "0.3.0-alpha.2",
+  "world_seed": 6219270167941237553,
+  "mirror_urls": [
+    "https://vane.sadaani.com/cas/"
+  ],
+  "modules": {
+    "client_wasm": {
+      "blake3": "1ff5dd809873ed706905b63a14fde07d69be3907b8d9d32fe5db9cc810aeb508",
+      "bytes": 48121,
+      "wit": "vane:game@0.1.0"
+    },
+    "server_wasm": {
+      "blake3": "1ff5dd809873ed706905b63a14fde07d69be3907b8d9d32fe5db9cc810aeb508",
+      "bytes": 48121,
+      "wit": "vane:game@0.1.0"
+    }
+  },
+  "physics": {
+    "tick_hz": 60,
+    "floating_origin_rebase_m": 2000.0,
+    "double_precision": true,
+    "max_rollback_bytes_per_entity": 256
+  },
+  "spatial_grid": {
+    "cell_size_m": 128.0,
+    "spawn_cell": [
+      0,
+      0,
+      0
+    ],
+    "hlod_root_hash": "3df808c946d10fc6af72abeb227c77cdf877d635e9e1f83704a8ef38edee2d32",
+    "cells": [
+      {
+        "coord": [
+          0,
+          0,
+          0
+        ],
+        "priority": "P0_SPAWN",
+        "collision_blob": "4204d7a54e0ab657e0f0e3d0d37e4598d45a4af9d11e4ff07288a817d2559578",
+        "acoustic_proxy_blob": null,
+        "geometry_lod0": "4204d7a54e0ab657e0f0e3d0d37e4598d45a4af9d11e4ff07288a817d2559578",
+        "meshlet_blob": null,
+        "base_mips_pack": "3df808c946d10fc6af72abeb227c77cdf877d635e9e1f83704a8ef38edee2d32",
+        "hires_mips_blobs": [],
+        "lightmap_blob": null,
+        "irradiance_volume_blob": null,
+        "voxel_geom_blob": null,
+        "shaders": [
+          "f20c38d798ba0bb57db335c70dd82294f6fa222d962fd1c70969fc114e1dbd4b",
+          "2b6a46daf6467d29cc45f37bedcd19958e0d8a6fa219efffb1882919352e130c",
+          "e17a52d82bf21c3b2e000093ad4e997106c5b39e1123893f9942493ed7f5de81"
+        ]
+      }
+    ]
+  },
+  "budgets": {
+    "max_draw_calls": 2500,
+    "max_vram_mb": 2048,
+    "max_post_passes": 2,
+    "max_wasm_memory_mb": 128
+  },
+  "publisher_pubkey": "ed25519:a0278b49acbd165212bf3b402ac1e7f184d52db18c8cd39a9ab84dc7b015595c",
+  "signature": "ed25519:6619e5f887f24bc4227a37177b852625bb49f0364ab3e68dacb4d3995433619ee2d17a79bb86fa2c7c36df94162c58149fa7b417d5fdbffd90f193be2f34bc0c"
+}

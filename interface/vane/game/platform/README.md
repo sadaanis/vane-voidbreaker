@@ -1,0 +1,1 @@
+Platform social, atomic CAS datastore, party, and Elo/region matchmaking APIs (`vane.sadaani.com/v1/*`).

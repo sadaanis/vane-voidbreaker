@@ -1,0 +1,1 @@
+Native 2D sprites, tilemaps, and 2D rigid-body physics (`vane:2d`: tilemap/tiled/rapier2d).

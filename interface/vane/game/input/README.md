@@ -1,0 +1,1 @@
+Normalized action-mapped input frames (leafwing-input-manager + HOTAS / 6-DoF axes).

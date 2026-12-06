@@ -1,0 +1,12 @@
+{
+  "asset": { "version": "2.0", "generator": "Vane: Voidbreaker Alpha Hull Builder" },
+  "scene": 0,
+  "scenes": [{ "name": "ViperInterceptor", "nodes": [0, 1, 2, 3, 4] }],
+  "nodes": [
+    { "name": "CockpitCore", "translation": [0.0, 0.0, 0.0], "scale": [1.0, 0.65, 2.2] },
+    { "name": "LeftWing", "translation": [-2.8, -0.1, 0.4], "scale": [1.8, 0.18, 1.1] },
+    { "name": "RightWing", "translation": [2.8, -0.1, 0.4], "scale": [1.8, 0.18, 1.1] },
+    { "name": "MainThruster", "translation": [0.0, 0.0, 2.4], "scale": [0.7, 0.7, 0.8] },
+    { "name": "DorsalTurret", "translation": [0.0, 0.75, -0.4], "scale": [0.35, 0.35, 0.6] }
+  ]
+}

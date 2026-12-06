@@ -1,0 +1,1 @@
+Fundamental value types shared across all Project Vane WIT interfaces.

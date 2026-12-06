@@ -1,0 +1,13 @@
+{
+  "world_seed": "0x564F494442524B31",
+  "sector_name": "Valkyrie Reach Alpha",
+  "mode": "orbit_skirmish",
+  "max_players": 32,
+  "tick_hz": 60,
+  "planets": [
+    { "id": 0, "name": "Kharos Canyon", "biome": "AridCanyon", "radius_m": 12000.0 },
+    { "id": 1, "name": "Thalassa Prime", "biome": "OceanicArchipelago", "radius_m": 14200.0 },
+    { "id": 2, "name": "Pyre Caldera", "biome": "VolcanicBasalt", "radius_m": 9600.0 },
+    { "id": 3, "name": "Niflheim Shelf", "biome": "IceMoon", "radius_m": 8600.0 }
+  ]
+}
