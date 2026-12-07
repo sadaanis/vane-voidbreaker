@@ -2,7 +2,7 @@
   "schema_version": 1,
   "world_id": "019a9f00-7b11-7000-8e42-564f49444252",
   "title": "Vane: Voidbreaker Alpha",
-  "version": "0.3.0-alpha.2",
+  "version": "0.4.0-alpha",
   "engine_min_semver": "0.3.0-alpha.2",
   "world_seed": 6219270167941237553,
   "mirror_urls": [
@@ -10,13 +10,13 @@
   ],
   "modules": {
     "client_wasm": {
-      "blake3": "1ff5dd809873ed706905b63a14fde07d69be3907b8d9d32fe5db9cc810aeb508",
-      "bytes": 48121,
+      "blake3": "b3cfc05d4fbe6d21f710168cbdf243a1217e129ac6964868c0676f10177d388b",
+      "bytes": 52025,
       "wit": "vane:game@0.1.0"
     },
     "server_wasm": {
-      "blake3": "1ff5dd809873ed706905b63a14fde07d69be3907b8d9d32fe5db9cc810aeb508",
-      "bytes": 48121,
+      "blake3": "b3cfc05d4fbe6d21f710168cbdf243a1217e129ac6964868c0676f10177d388b",
+      "bytes": 52025,
       "wit": "vane:game@0.1.0"
     }
   },
@@ -66,5 +66,5 @@
     "max_wasm_memory_mb": 128
   },
   "publisher_pubkey": "ed25519:a0278b49acbd165212bf3b402ac1e7f184d52db18c8cd39a9ab84dc7b015595c",
-  "signature": "ed25519:6619e5f887f24bc4227a37177b852625bb49f0364ab3e68dacb4d3995433619ee2d17a79bb86fa2c7c36df94162c58149fa7b417d5fdbffd90f193be2f34bc0c"
+  "signature": "ed25519:a831d7899f3b5f5359d106402df3f499dbae9277174eb08cf25c11e97d91ece1456abbc08b96a15c46d97055f9c5043461d5fb66426b1b11af7052837a893e07"
 }

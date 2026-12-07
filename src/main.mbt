@@ -4,6 +4,10 @@
 let world_seed_ref : Ref[UInt64] = { val: 0UL }
 let system_ref : Ref[StarSystem?] = { val: None }
 let skirmish_ref : Ref[ @modes.OrbitSkirmishState? ] = { val: None }
+let defense_ref : Ref[ @modes.SectorDefenseState? ] = { val: None }
+let fleet_ref : Ref[ @modes.FleetStrikeState? ] = { val: None }
+let drones_ref : Array[AiDroneState] = []
+let killcam_journal : KillcamJournal = new_killcam_journal()
 let ships_map : Map[UInt64, ShipFlightState] = Map::from_array([])
 let ships_list : Array[ShipFlightState] = []
 let projectiles : Array[ProjectileSlot] = new_projectile_pool()
@@ -170,6 +174,29 @@ pub fn vb_init(world_seed : UInt64) -> Unit {
     rgba_hex: 0x14B8A6FFU,
   })
 
+    let p0 = sys.planets[0]
+    if defense_ref.val is None {
+      defense_ref.val = Some(@modes.new_sector_defense(
+        Float::from_double(p0.center_x),
+        Float::from_double(p0.center_y),
+        Float::from_double(p0.center_z),
+        p0.radius_m,
+      ))
+    }
+    if fleet_ref.val is None {
+      fleet_ref.val = Some(@modes.new_fleet_strike())
+    }
+    if drones_ref.length() == 0 {
+      let spawned = spawn_drone_squadron(
+        6,
+        Float::from_double(p0.center_x),
+        Float::from_double(p0.center_y) + p0.radius_m + 3500.0F,
+        Float::from_double(p0.center_z),
+      )
+      for d = 0; d < spawned.length(); d = d + 1 {
+        drones_ref.push(spawned[d])
+      }
+    }
   // Pre-seed deterministic ship entities 100..=107 for 8-player Orbit Skirmish.
   for i = 0; i < 8; i = i + 1 {
     let _ = ensure_ship(100UL + i.to_uint64())
@@ -267,7 +294,29 @@ pub fn vb_tick(tick_index : UInt, dt_secs : Float) -> Unit {
     if fired_m {
       emit_audio_cmd(cmd_buf, ship.entity_id, audio_tag_missile(), 0.9F, 0U)
     }
+    record_killcam_input(
+      killcam_journal,
+      tick_index,
+      ship.entity_id,
+      tz,
+      yaw,
+      fire_p,
+    )
     emit_transform_cmd(cmd_buf, ship)
+  }
+
+  let active_drones = step_ai_drones(
+    drones_ref,
+    Float::from_double(p0.center_x),
+    Float::from_double(p0.center_y) + p0.radius_m + 3500.0F,
+    Float::from_double(p0.center_z),
+    dt_secs,
+  )
+  match defense_ref.val {
+    Some(def) => {
+      let _ = @modes.step_sector_defense(def, active_drones)
+    }
+    None => ()
   }
 
   let kills = step_projectiles(projectiles, ships_list, dt_secs)

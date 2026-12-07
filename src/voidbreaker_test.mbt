@@ -84,3 +84,49 @@ test "wing_shear_induces_asymmetric_spin_under_thrust" {
   assert_true(ship.ang_y < -0.05F)
   assert_true(ship.ang_z > 0.05F)
 }
+
+test "phase20_modes_ai_drones_salvage_upgrades_and_killcam_journal" {
+  // 1. Sector Defense co-op wave advancement
+  let sd = @modes.new_sector_defense(0.0F, 0.0F, 0.0F, 12000.0F)
+  assert_eq(@modes.target_drones_for_wave(1U), 6)
+  for _t = 0; _t < 125; _t = _t + 1 {
+    let _ = @modes.step_sector_defense(sd, 0)
+  }
+  assert_eq(sd.wave_index, 2U)
+
+  // 2. Fleet Strike capital subsystem cascade (reactor protected until shields down)
+  let fs = @modes.new_fleet_strike()
+  @modes.strike_capital_subsystem(fs, @modes.FleetTeam::Syndicate, 2, 500)
+  assert_eq(fs.syndicate.reactor_hp, 2000)
+  @modes.strike_capital_subsystem(fs, @modes.FleetTeam::Syndicate, 0, 1500)
+  assert_eq(fs.syndicate.shield_gen_hp, 0)
+  @modes.strike_capital_subsystem(fs, @modes.FleetTeam::Syndicate, 2, 2000)
+  assert_true(fs.winner is Some(@modes.FleetTeam::Vanguard))
+
+  // 3. Deterministic AI drones boids + lead pursuit
+  let d1 = @src.spawn_drone_squadron(6, 0.0F, 16000.0F, 0.0F)
+  let d2 = @src.spawn_drone_squadron(6, 0.0F, 16000.0F, 0.0F)
+  let a1 = @src.step_ai_drones(d1, 200.0F, 16000.0F, 100.0F, 1.0F / 60.0F)
+  let a2 = @src.step_ai_drones(d2, 200.0F, 16000.0F, 100.0F, 1.0F / 60.0F)
+  assert_eq(a1, 6)
+  assert_eq(a2, 6)
+  assert_eq(d1[0].px.reinterpret_as_uint(), d2[0].px.reinterpret_as_uint())
+
+  // 4. Salvage upgrade economy
+  let up = @src.new_ship_upgrades()
+  @src.add_salvage_scrap(up, 120U)
+  assert_true(@src.try_purchase_upgrade(up, 2))
+  assert_eq(up.thruster_tier, 1U)
+  assert_true(@src.thruster_multiplier(up) > 1.10F)
+
+  // 5. Kill-cam ring buffer & spectator switching
+  let jc = @src.new_killcam_journal()
+  for tick = 0U; tick < 400U; tick = tick + 1U {
+    @src.record_killcam_input(jc, tick, 100UL, 1.0F, 0.0F, tick % 2U == 0U)
+  }
+  assert_eq(jc.count, @src.KILLCAM_RING_FRAMES)
+  let t1 = @src.cycle_spectator_target(jc, [100UL, 101UL, 102UL])
+  let t2 = @src.cycle_spectator_target(jc, [100UL, 101UL, 102UL])
+  assert_eq(t1, 100UL)
+  assert_eq(t2, 101UL)
+}
