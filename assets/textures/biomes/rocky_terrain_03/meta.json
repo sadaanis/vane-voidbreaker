@@ -1,0 +1,24 @@
+{
+  "id": "rocky_terrain_03",
+  "biome": "lush_alien",
+  "layer": 6,
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/rocky_terrain_03",
+  "attribution": "Powered by Poly Haven",
+  "resolution": "2048x2048",
+  "normal_convention": "+Y OpenGL",
+  "files": {
+    "albedo": {
+      "bytes": 5271496,
+      "format": "UASTC+ZSTD->BC7_SRGB"
+    },
+    "normal": {
+      "bytes": 4744853,
+      "format": "UASTC+ZSTD->BC5_UNORM"
+    },
+    "ormh": {
+      "bytes": 4757462,
+      "format": "UASTC+ZSTD->BC7_UNORM"
+    }
+  }
+}

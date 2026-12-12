@@ -1,0 +1,24 @@
+{
+  "id": "red_sand",
+  "biome": "arid_canyon",
+  "layer": 0,
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/red_sand",
+  "attribution": "Powered by Poly Haven",
+  "resolution": "2048x2048",
+  "normal_convention": "+Y OpenGL",
+  "files": {
+    "albedo": {
+      "bytes": 3554582,
+      "format": "UASTC+ZSTD->BC7_SRGB"
+    },
+    "normal": {
+      "bytes": 4865143,
+      "format": "UASTC+ZSTD->BC5_UNORM"
+    },
+    "ormh": {
+      "bytes": 4344055,
+      "format": "UASTC+ZSTD->BC7_UNORM"
+    }
+  }
+}

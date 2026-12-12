@@ -1,0 +1,24 @@
+{
+  "id": "snow_floor",
+  "biome": "cryo_glacial",
+  "layer": 5,
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/snow_floor",
+  "attribution": "Powered by Poly Haven",
+  "resolution": "2048x2048",
+  "normal_convention": "+Y OpenGL",
+  "files": {
+    "albedo": {
+      "bytes": 4752187,
+      "format": "UASTC+ZSTD->BC7_SRGB"
+    },
+    "normal": {
+      "bytes": 4697239,
+      "format": "UASTC+ZSTD->BC5_UNORM"
+    },
+    "ormh": {
+      "bytes": 3988133,
+      "format": "UASTC+ZSTD->BC7_UNORM"
+    }
+  }
+}

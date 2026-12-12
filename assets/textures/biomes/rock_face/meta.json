@@ -1,0 +1,24 @@
+{
+  "id": "rock_face",
+  "biome": "arid_canyon",
+  "layer": 1,
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/rock_face",
+  "attribution": "Powered by Poly Haven",
+  "resolution": "2048x2048",
+  "normal_convention": "+Y OpenGL",
+  "files": {
+    "albedo": {
+      "bytes": 5155655,
+      "format": "UASTC+ZSTD->BC7_SRGB"
+    },
+    "normal": {
+      "bytes": 5165154,
+      "format": "UASTC+ZSTD->BC5_UNORM"
+    },
+    "ormh": {
+      "bytes": 3756761,
+      "format": "UASTC+ZSTD->BC7_UNORM"
+    }
+  }
+}

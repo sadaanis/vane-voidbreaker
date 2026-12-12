@@ -1,0 +1,24 @@
+{
+  "id": "mud_cracked_dry_03",
+  "biome": "volcanic_basalt",
+  "layer": 3,
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/mud_cracked_dry_03",
+  "attribution": "Powered by Poly Haven",
+  "resolution": "2048x2048",
+  "normal_convention": "+Y OpenGL",
+  "files": {
+    "albedo": {
+      "bytes": 5241144,
+      "format": "UASTC+ZSTD->BC7_SRGB"
+    },
+    "normal": {
+      "bytes": 5251367,
+      "format": "UASTC+ZSTD->BC5_UNORM"
+    },
+    "ormh": {
+      "bytes": 4609738,
+      "format": "UASTC+ZSTD->BC7_UNORM"
+    }
+  }
+}

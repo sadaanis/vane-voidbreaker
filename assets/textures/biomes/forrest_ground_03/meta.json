@@ -1,0 +1,24 @@
+{
+  "id": "forrest_ground_03",
+  "biome": "lush_alien",
+  "layer": 7,
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/a/forrest_ground_03",
+  "attribution": "Powered by Poly Haven",
+  "resolution": "2048x2048",
+  "normal_convention": "+Y OpenGL",
+  "files": {
+    "albedo": {
+      "bytes": 5542927,
+      "format": "UASTC+ZSTD->BC7_SRGB"
+    },
+    "normal": {
+      "bytes": 5322407,
+      "format": "UASTC+ZSTD->BC5_UNORM"
+    },
+    "ormh": {
+      "bytes": 5142655,
+      "format": "UASTC+ZSTD->BC7_UNORM"
+    }
+  }
+}
